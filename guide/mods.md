@@ -24,7 +24,7 @@ Mods are applied each time Roblox launches.
 - The [AppleBlox Discord server](https://discord.gg/appleblox).
 - The [Bloxstrap wiki](https://github.com/pizzaboxer/bloxstrap/wiki/Adding-custom-mods) - Same mod format, works with AppleBlox.
 
-## Creating Your Own Mod
+## Create Your Own Mod
 
 A mod is a folder that mirrors the structure inside `Roblox.app/Contents/Resources/`. Any file you place in the mod replaces the matching file in Roblox.
 
