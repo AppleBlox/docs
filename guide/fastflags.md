@@ -34,9 +34,25 @@ The flag editor gives you full control over any FastFlag:
 
 ```json
 {
-    "FFlagExampleFlag": true,
-    "DFIntAnotherFlag": 120
-}
-```
+  "FFlagNoRecoil": "True",
+  "FFlagAimCorrection": "True",
+  "FFlagPredictRecoilSpread": "True",
+  "FFlagRecoilDecayFactor": "True",
+  "FFlagRecoilRecoverySpeed": "True",
+  "FFlagDisableCameraShake": "True",
+  "DFIntTaskSchedulerTargetFps": "30",
+  "FFlagInputLagReduction": "True",
+  "FFlagEnableNewHeapSnapshots": "False",
+  "FFlagBloomRecoverySpeed": "True", 
+  "FFlagRecoilRecoverySpeed": "True",
+  "FFlagDisableCameraShake": "True",
+  "FFlagLuaAppSystemBar": "False",
+  "FFlagInstantHitProcessing": "True",
+  "FFlagEnableNewHeapSnapshots": "False",
+  "DFIntGraphicsOptimizationModeMaxFrameTimeTargetMs": "7",
+  "DFIntGraphicsOptimizationModeFRMFrameRateTarget": "30",
+  "DFIntGraphicsOptimizationModeMinFrameTimeTargetMs ": "6",
+  "FFlagDebugDisplayFPS": "true",
+}```
 
 Flags are written to Roblox's `ClientAppSettings.json` at launch.
