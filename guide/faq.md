@@ -76,7 +76,7 @@ See [File Locations](/reference/file-locations) for a full reference.
 
 ### How do I report a bug or suggest a feature?
 
-Join the [AppleBlox Discord server](https://discord.gg/appleblox) or open an issue on the [GitHub repository](https://github.com/AppleBlox/appleblox/issues).
+Join the [Appleblox Discord server](https://appleblox.com/discord) or open an issue on the [GitHub repository](https://github.com/AppleBlox/appleblox/issues).
 
 ## Installation Issues
 
@@ -117,7 +117,7 @@ Alternatively, you can right-click on the app and select "Open" from the context
 There are three main reasons:
 
 1. **Hardware limitations** - If your computer is older or has lower specs, you may experience lag. FastFlags are development features used by Roblox engineers. They're not magic FPS boosters.
-2. **AppleBlox issue** - If you have a capable computer but still experience lag, please report the bug on the [Discord server](https://discord.gg/appleblox).
+2. **AppleBlox issue** - If you have a capable computer but still experience lag, please report the bug on the [ Discord server](https://appleblox.com/discord).
 
 ::: warning
 Do not copy/paste flags you don't understand, especially massive lists of "FPS" flags that YouTubers often promote. Many of these are placebo effects at best, and might contain invalid flags that Roblox has deprecated.
@@ -168,7 +168,7 @@ You need to enable the **Delegate Launching** setting inside the **Behavior** ta
 
 ### Multi-instance not working
 
-Multi-instance is very buggy, unsupported, and no longer actively maintained. Roblox has been cracking down on multi-instance methods, so it may not work. Refer to the [AppleBlox Discord server](https://discord.gg/appleblox) for community-sourced alternatives. No official support is provided for these methods.
+Multi-instance is very buggy, unsupported, and no longer actively maintained. Roblox has been cracking down on multi-instance methods, so it may not work. Refer to the [Appleblox Discord server](https://appleblox.com/discord) for community-sourced alternatives. No official support is provided for these methods.
 
 ### Delegate launching isn't intercepting Roblox links
 
